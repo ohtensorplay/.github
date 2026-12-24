@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bluemoon-o2/TensorPlay/main/docs/images/tensorplay-lockup-dark.png" alt="TensorPlay" width="460" />
+<img src="https://raw.githubusercontent.com/bluemoon-o2/TensorPlay/main/docs/images/tensorplay-lockup.png" alt="TensorPlay" width="460" />
 
 ### Travel light. Reach the frontier.
 
